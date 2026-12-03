@@ -10,7 +10,7 @@ On a schedule, a GitHub Actions workflow appends one to a few lines to `activity
 
 1. The workflow in `.github/workflows/activity.yml` runs on a fixed cron time (daily at 09:17 UTC by default) and on manual dispatch.
 2. It installs the package and validates the configuration. An invalid configuration fails the run with a readable message.
-3. `larper-github` checks that today is an active weekday and that the configured interval has passed since the last log entry. If not, it exits without committing.
+3. `larper-github` checks that today is an active wedekday and that the configured interval has passed since the last log entry. If not, it exits without committing.
 4. Otherwise it appends the entries, trims the log to the configured length, and commits each entry separately.
 5. The workflow pushes using the built-in `GITHUB_TOKEN`.
 
