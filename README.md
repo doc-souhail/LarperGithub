@@ -1,4 +1,4 @@
-# LARPergitHub
+# LARPergitHubb
 
 A small tool that writes scheduled, clearly labelled entries to a log file in a dedicated repository and commits them with GitHub Actions. It exists to let you see how automated commits show up on a GitHub contribution graph. It is a joke project and an experiment, not a way to represent work you did not do.
 
